@@ -1,0 +1,560 @@
+# Codex CLI 简体中文静态文案映射
+# 每行: 英文源文本<TAB>简体中文译文; 译文 UTF-8 字节数不得大于源文本
+# 注意: 禁止单英文单词映射, 否则会误伤 JSON/协议字段 (如 isDefault 中的 Default)
+ Ensure proper safeguards are in place before granting full access. 	授予完全访问前请确保有适当的安全保障。
+(Identical to Agent mode)	(同 Agent 模式)
+(current)	(当前)
+(default)	(默认)
+(optional) Share what was refused and why it should have been allowed	（可选）分享被拒内容及应允原因
+(optional) Write a short description to help us further	（可选）写简短描述以助改进
+1 hook needs review before it can run.	1 个钩子需审查。
+API key	API键
+API key login is disabled by this workspace. Sign in with ChatGPT to continue.	此工作区禁 API 登录，请用 ChatGPT 登录。
+API key login is disabled.	API 登录已禁用。
+Abandon remaining required app setup.	放弃剩余必需应用设置。
+Accept the current list selection.	接受当前列表选择。
+Action: 	操作:
+Actions without an active shortcut.	无活动快捷键的操作。
+Add a marketplace from a Git repo or local root.	从 Git 仓库或本地根添加市场。
+Add alternate binding	添加备用绑定
+Add notes	加备注
+Admin assigned	管理分配
+Admin config	管理配置
+Advance to the next app.	到下一个应用。
+After a tool executes	工具执行后
+After context compaction	上下文压缩后
+All configurable shortcuts.	全部可配置快捷键。
+Allow for this session	允许本会话
+Allow this request and continue.	允许此请求并继续。
+Allow this request and remember this choice for future requests.	允许并记住此选择。
+Allow this request and remember this choice for this session.	允许并记住本会话选择。
+Already installed in this session.	本会话中已安装。
+Answer required fields before submitting.	提交前填写必填字段。
+Approval prompt shortcuts.	审批提示快捷键。
+Approve for me	自动审批
+Approve for the session when available.	可用时批准本会话。
+Approve the primary option.	批准主要选项。
+Approve with an exec-policy prefix when available.	可用时带 exec 策略批准。
+Ask for approval	请求审批
+Assigned actions:	分配操作:
+Back to shortcuts	返回快捷键
+Before a tool executes	工具执行前
+Before context compaction	上下文压缩前
+Begin a change operator and wait for a text object.	开始修改操作符等待对象。
+Begin a delete operator and wait for a motion.	开始删除操作符等待动作。
+Begin a yank operator and wait for a motion.	开始复制操作符等待动作。
+Benign usage blocked due to safety checks or refusals.	安全检查或拒绝导致正常使用被阻。
+Browse plugins from available marketplaces.	从可用市场浏览插件。
+Bundled apps remain installed.	捆绑应用保持安装。
+Can be installed	可安装
+Cancel a pending Vim operator.	取消 Vim 操作符。
+Cancel an elicitation request.	取消信息收集请求。
+Cancel and close selection views.	取消并关闭选择视图。
+Cancel the pending operator.	取消待处理操作符。
+Cancel the pending text object.	取消待处理文本对象。
+Cancel this request	取消此请求
+Cancel this tool call	取消此工具调用
+Capture a key for this unbound action.	为该未绑定操作捕获按键。
+Capture a replacement key.	捕获替换按键。
+Capture one key and bind this action.	捕获按键并绑定操作。
+Change from cursor to end of line and enter insert mode.	光标到行尾并插入。
+Changes write the root 	更改写入根 
+ChatGPT login is disabled	ChatGPT 登录已禁用
+Check reset availability.	检查重置可用性。
+Checking your available resets...	正在检查可用重置…
+Choose a communication style for Codex.	选择 Codex 的交流风格。
+Choose a different reset.	选择其他重置。
+Choose an action	选择操作
+Choose the binding to replace.	选择要替换的绑定。
+Choose the explicit deny option when available.	可用时选择显式拒绝选项。
+Choose which existing binding to replace.	选择要替换的现有绑定。
+Clear the terminal UI.	清空终端界面。
+Close the pager overlay.	关闭分页器。
+Close the transcript overlay.	关闭记录浮层。
+Cloud-managed config	云端管理配置
+Codex can edit files	Codex 可编辑
+Codex can read files	Codex 可读
+Collaboration mode	协作模式
+Commands: /goal edit, /goal clear	命令 /goal edit, /goal clear
+Commands: /goal edit, /goal pause, /goal clear	命令 /goal edit, /goal pause, /goal clear
+Commands: /goal edit, /goal resume, /goal clear	命令 /goal edit, /goal resume, /goal clear
+Composer submission and queue shortcuts.	输入框提交与队列快捷键。
+Concise, task-focused, and direct.	简洁、聚焦任务且直接。
+Config 	配置
+Config key: 	配置键:
+Configure this shortcut.	配置此快捷键。
+Connectivity diagnostics	连接诊断
+Continue without waiting for refresh to complete.	无需等待刷新完成即可继续。
+Conversation:	对话:
+Could not load transcript preview	无法加载记录预览
+Couldn't load usage limit resets. Please try again.	无法加载重置，请重试。
+Couldn't reset usage. Please try again.	无法重置用量，请重试。
+Crash, error message, hang, or broken UI/behavior.	崩溃、错误、卡住或界面异常。
+Created:	创建:
+Current 	当前
+Current: 	当前:
+Custom global	自定义
+Custom permissions	自定义权限
+Custom root override	自定义根覆盖
+Cyber models carry a higher risk of dangerous actions.	Cyber 模型危险操作风险更高。
+Data shared with this app is subject to the app's 	与此应用共享的数据受应用
+Decline and provide corrective guidance.	拒绝并提供纠正指导。
+Decline this request and continue.	拒绝此请求并继续。
+Decrease reasoning effort.	降低推理强度。
+Default keymap	默认键位
+Delete from cursor to end of line.	删除光标到行尾。
+Delete from cursor to line end.	删除光标到行尾。
+Delete from cursor to line start.	删除光标到行首。
+Delete one grapheme to the left.	向左删除一字符。
+Delete one grapheme to the right.	向右删除一字符。
+Delete the character under the cursor and enter insert mode.	删光标处字符并插入。
+Delete the character under the cursor.	删光标处字符。
+Delete the current line.	删当前行。
+Delete the next word.	删下一词。
+Delete the previous word.	删前一词。
+Delete the root override and use the default keymap again.	删除根覆盖并恢复默认键位。
+Detected OPENAI_API_KEY environment variable.  	检测到 OPENAI_API_KEY 环境变量。  
+Detected: 	检测:
+Directory:	目录:
+Disabled by admin	管理员禁用
+Edit Shortcut	编辑快捷
+Edit the most recently queued message.	编辑最近排队消息。
+Enable or disable skills.	启用或禁用技能。
+Enable the plugins feature to use /plugins.	启用插件功能以使用 /plugins。
+Enable/Disable Skills	启用/禁用技能
+Enabled by Admin	管理员启用
+Enter a marketplace source.	输入市场来源。
+Enter a source to make its plugins available in this menu.	输入来源使插件在此菜单可用。
+Enter insert mode after the cursor.	光标后进入插入模式。
+Enter insert mode at end of line.	行尾进入插入模式。
+Enter insert mode at the cursor.	光标处插入。
+Enter insert mode at the first non-blank character.	首个非空白处插入。
+Enter owner/repo, a Git URL, or a local marketplace path.	输入 owner/repo、Git URL 或本地市场路径。
+Environment: 	环境:
+Error: 	错误:
+Every configurable action currently has a shortcut.	所有可配置操作均已设置快捷键。
+Examples: owner/repo, git URL, ./marketplace	例：owner/repo, git URL, ./marketplace
+Exercise caution when enabling full access. This significantly increases the risk of data loss, leaks, or unexpected behavior.	启用完全访问务必谨慎，显著增加数据丢失、泄露或意外风险。
+Failed to add marketplace from the provided source.	无法从来源添加市场。
+Failed to add marketplace.	添加市场失败。
+Failed to enable Approve for me: 	启用自动审批失败：
+Failed to load plugin details.	加载插件详情失败。
+Failed to load plugins.	加载插件失败。
+Failed to open this session in the Desktop app: 	在桌面应用打开会话失败：
+Failed to read session metadata from selected session	无法读取所选会话元数据
+Failed to refresh overridden Approve for me settings: 	刷新审批覆盖设置失败：
+Failed to remove marketplace.	移除市场失败。
+Failed to remove the selected marketplace.	移除所选市场失败。
+Failed to save Agent mode warning preference: 	保存智能体警告偏好失败：
+Failed to save Plan mode reasoning effort: 	保存计划模式推理失败：
+Failed to save view mode	保存视图模式失败
+Failed to shut down app-server picker session	关闭选择器会话失败
+Fast off	Fast 关
+Fast on	Fast开
+Filter:	筛选
+Filter: 	筛选:
+Fork a previous session	分支先前会话
+Forked from	分支源
+Frequently customized shortcuts.	常用自定义快捷键。
+Full Access	全访问
+Global and chat-level shortcuts.	全局与对话级快捷键。
+Go back	返回
+I've installed it	我已安装
+Increase reasoning effort.	提高推理强度。
+Inline editor movement and editing shortcuts.	内联编辑移动与编辑快捷键。
+Insert a newline in the editor.	编辑器中插入换行。
+Inspect keypresses	检查按键
+Inspect keypresses from your terminal.	从终端检查按键输入。
+Install on ChatGPT	在 ChatGPT 安装
+Install the required Apps in ChatGPT to continue:	请在 ChatGPT 安装所需应用以继续：
+Install this plugin now.	立即安装此插件。
+Installed by admin	管理员安装
+Installing plugin...	安装插件…
+Internal error: missing the 'auto' approval preset.	内部错误：缺少 auto 审批预设。
+Internal error: missing the 'full-access' approval preset.	内部错误：缺少 full-access 预设。
+Internal error: missing the 'read-only' approval preset.	内部错误：缺少 read-only 预设。
+Interrupt the active turn.	中断当前回合。
+Issues	问题
+Jump to the beginning.	跳到开头。
+Jump to the end.	跳到末尾。
+Jump to the first list item.	跳到首项。
+Jump to the last list item.	跳到最后项。
+Keep current bindings and add another key.	保留当前绑定并添加按键。
+Keep it paused; use /goal resume later	保持暂停；稍后用 /goal resume
+Keep the current binding and add another key.	保留当前绑定并添加按键。
+Keep this marketplace installed.	保持此市场已安装。
+Keypress Inspector	按键检查器
+Learn more	了解
+Leave keymap unchanged.	保持键位不变。
+Lifecycle hooks from config and enabled plugins.	配置与已启用插件的生命周期钩子。
+List skills	列技能
+Loading OpenAI Curated plugins...	正在加载 Curated 插件…
+Loading available plugins...	正在加载可用插件…
+Loading plugin details...	加载插件详情…
+Loading plugins...	加载插件…
+Loading recent transcript...	正在加载近期记录…
+Loading selected pet...	加载所选宠物…
+Loading...	加载…
+Local plugin functionality is already available.	本地插件功能已可用。
+Local plugin functionality is still available.	本地插件功能仍可用。
+Manage on ChatGPT	ChatGPT 管理
+Managed hooks are always on; press 	托管钩子常开；按
+Mark it active and continue when idle	标记为活动并继续
+Marketplace add failed	市场添加失败
+Marketplace removal failed	市场移除失败
+Model provider	提供商
+Modified since last trusted - review required	上次信任后已修改 - 需审查
+Move down or recall newer history in Vim normal mode.	Vim 普通模式下移或调新历史。
+Move horizontally left in list pickers.	列表选择器水平左移。
+Move horizontally right in list pickers.	列表选择器水平右移。
+Move left in Vim normal mode.	Vim 普通模式左移。
+Move list selection down by one page.	列表选择下翻一页。
+Move list selection down.	列表选择下移。
+Move list selection up by one page.	列表选择上翻一页。
+Move list selection up.	列表选择上移。
+Move right in Vim normal mode.	Vim 普通模式右移。
+Move the cursor down.	光标下移。
+Move the cursor left.	光标左移。
+Move the cursor right.	光标右移。
+Move the cursor up.	光标上移。
+Move to the beginning of the line.	移到行首。
+Move to the beginning of the previous word.	移到前词开头。
+Move to the end of the current or next word.	移到当前或下词末尾。
+Move to the end of the line.	移到行尾。
+Move to the end of the next word.	移到下词末尾。
+Move to the next history search match.	移到下个历史搜索匹配。
+Move to the start of the line.	移到行首。
+Move to the start of the next word.	移到下词开头。
+Move to the start of the previous word.	移到前词开头。
+Move up or recall older history in Vim normal mode.	Vim 普通模式上移或调旧历史。
+New hook - review required	新钩子 - 需审查
+No OpenAI Curated plugins available	无可用 Curated 插件
+No OpenAI Curated plugins available.	无可用 Curated 插件。
+No additional app authentication is required.	无需额外应用认证。
+No changes	无更改
+No common shortcut actions are available.	无可用常用快捷键操作。
+No common shortcuts	无常用快捷键
+No configurable actions are available in this group.	此组无可配置操作。
+No configurable shortcuts are available.	无可配置快捷键。
+No configured Git marketplaces to upgrade.	无配置的 Git 市场可升级。
+No custom root override to remove.	无自定义根覆盖可移除。
+No customized shortcuts	无自定义快捷
+No explicit principals	无显式主体
+No fields	无字段
+No hooks installed for this event.	此事件未安装钩子。
+No installed plugins	无已安装插件
+No installed plugins.	无已安装插件。
+No marketplace plugins available	无市场插件可用
+No options	无选项
+No personality instructions.	无个性说明。
+No plugin MCP servers.	无插件 MCP。
+No plugin hooks.	无插件钩。
+No plugin skills.	无插件技。
+No plugins are available in the discovered marketplaces.	发现的市场中无可用插件。
+No plugins available in this marketplace	此市场无可用插件
+No plugins available in this marketplace.	此市场无可用插件。
+No plugins have been shared with you.	没有共享给您的插件。
+No results for your search	无搜索结果
+No root-level keymap overrides have been configured.	尚未配置根级键位覆盖。
+No sessions yet	暂无会话
+No shared plugins available	无共享插件可用
+No shortcuts available	无可用快捷键
+No shortcuts in this group	此组无快捷键
+No skills available.	无可用技能。
+No transcript available for this session	此会话无记录
+No transcript preview available	无记录预览
+No unbound shortcuts	无未绑快捷
+No usage limit resets are available.	无可用用量重置。
+No usage limit resets available.	无可用用量重置。
+No workspace directory plugins are available.	无工作区目录插件可用。
+No workspace plugins available	无工作区插件可用
+No, and block this host in the future	否，以后阻止该主机
+No, and tell Codex what to do differently	否，让 Codex 改用其他方式
+No, but continue without it	否，继续不使用
+No, continue without permissions	否，继续不授权
+No, continue without running it	否，继续不运行
+None of the above	以上都不是
+Not installable	不可安装
+Note: 	备注
+Objective: 	目标：
+Only configured Git marketplaces can be upgraded.	仅可升级已配置的 Git 市场。
+Only ctrl, alt, and shift modifiers can be stored in `tui.keymap`.	`tui.keymap` 仅存 ctrl、alt、shift 修饰键。
+Only printable ASCII keys can be stored in `tui.keymap`.	`tui.keymap` 仅存可打印 ASCII 键。
+Open a live inspector that shows the detected key, config key, and matching actions.	实时查看检测键、配置键和匹配操作。
+Open a new line above and enter insert mode.	上方新开一行并插入。
+Open a new line below and enter insert mode.	下方新开一行并插入。
+Open approval details fullscreen.	全屏打开审批详情。
+Open history search or move to the previous match.	打开历史搜索或移到上匹配。
+Open the ChatGPT app management page	打开 ChatGPT 应用管理页
+Open the app page in your browser.	浏览器打开应用页。
+Open the approval source thread when available.	可用时打开审批来源对话。
+Open the current draft in an external editor.	外部编辑器打开当前草稿。
+Open the transcript overlay.	打开记录浮层。
+Operator motion down.	操作符下移。
+Operator motion left.	操作符左移。
+Operator motion right.	操作符右移。
+Operator motion to end of word.	操作符移到词尾。
+Operator motion to line end.	操作符移到行尾。
+Operator motion to line start.	操作符移到行首。
+Operator motion to start of next word.	操作符移到下词首。
+Operator motion to start of previous word.	操作符移到前词首。
+Operator motion up.	操作符上移。
+Optionally, add details in notes (tab).	可选：备注加详情(tab)。
+Or mention your thread ID 	或提及您的对话 ID 
+Output was off-target, incorrect, incomplete, or unhelpful.	输出偏离、错误、不完整或无帮助。
+Pager and selection-list navigation shortcuts.	分页器与列表导航快捷键。
+Paste a different key if you prefer to use another account.	如用其他账户可粘贴不同密钥。
+Paste after the cursor.	光标后粘贴。
+Paste or type your API key	粘贴或输入 API 密钥
+Paste or type your API key below. It will be stored locally in auth.json.  	在下方输入 API 密钥，存于本地 auth.json。  
+Paste the kill buffer.	粘贴缓冲区。
+Pay for what you use	按使用量付费
+Permission rule:	权限规则:
+Permission rule: 	权限规则:
+Personality selection is disabled until startup completes.	启动完成前无法选择个性。
+Pick another key	选其他键
+Pick one	选一
+Pick one current binding, then capture its replacement.	先选一个现有绑定，再捕获替换键。
+Please open an issue using the following URL:	请使用以下 URL 打开 issue：
+Plugin Creator	插件创建
+Plugin detail unavailable	插件详情不可用
+Plugin marketplace unavailable	插件市场不可用
+Plugins are disabled.	插件已禁用。
+Preparing the terminal pet.	正在准备终端宠物。
+Press Enter to enter a marketplace source.	按 Enter 输入市场来源。
+Press Enter to start. Then press any key to inspect it; Ctrl+C exits.	按 Enter 开始，再按任意键检查；Ctrl+C 退出。
+Press any key to see what Codex receives. Esc is inspected; Ctrl+C closes.	按任意键查看 Codex 接收；Esc 检查；Ctrl+C 关闭。
+Press esc to close.	按 esc 关闭。
+Press the new key now. Esc cancels.	按新键。Esc 取消。
+Project config	项目配置
+Proposed Plan	拟定计划
+Provide your own API key	提供 API 密钥
+Proxy environment variables are set and may affect connectivity.	已设置代理环境变量，可能影响连接。
+Queue the draft while a task is running.	任务运行时排队草稿。
+Raw event: 	事件:
+Read Only	只读
+Reason: 	原因:
+Redeem usage limit reset	兑换用量重置
+Refactor	重构
+Remap Shortcut	重映射
+Remove custom binding	移除自定义绑定
+Remove this marketplace from the available plugin list.	从可用插件列表中移除此市场。
+Removing marketplace...	正在移除市场…
+Repeat delete operator to delete the whole line.	重复删除操作符删整行。
+Repeat yank operator to yank the whole line.	重复复制操作符复整行。
+Replace Binding	替换绑定
+Replace all bindings	替换全部绑定
+Replace binding	替换绑定
+Replace every current binding with one key.	用一个按键替换所有现有绑定。
+Replace one binding...	替换一个绑定…
+Replace this binding.	替换此绑定。
+Resetting your usage...	正在重置用量…
+Restore the default keymap binding.	恢复默认键位绑定。
+Resume a previous session	恢复先前会话
+Resume paused goal?	恢复目标？
+Return to key capture for this action.	返回该操作的按键捕获。
+Return to the first unanswered question.	返回首个未回答问题。
+Return to the plugin list.	返回插件列表。
+Return to the shortcut list.	返回快捷键列表。
+Review the confirmation prompt again.	重新审查确认提示。
+Review the diff	审查差异
+Right before Codex ends its turn	Codex 结束回合前
+Right before a session ends	会话结束前
+Right before a subagent ends its turn	子智能体结束回合前
+Root-level shortcut overrides.	根级快捷键覆盖。
+Run the tool and continue.	运行工具并继续。
+Run the tool and remember this choice for future tool calls.	运行并记住此选择。
+Run the tool and remember this choice for this session.	运行并记住本会话选择。
+Scroll down by half a page.	向下滚动半页。
+Scroll down by one page.	向下滚动一页。
+Scroll down by one row.	向下滚动一行。
+Scroll up by half a page.	向上滚动半页。
+Scroll up by one page.	向上滚动一页。
+Scroll up by one row.	向上滚动一行。
+See the key Codex detects and any shortcuts assigned to it.	查看 Codex 检测键及其绑定的快捷键。
+Select Personality	选择个性
+Select a base branch	选择基础分支
+Select an around text object.	选择外围文本对象。
+Select an inner text object.	选择内部文本对象。
+Select an option to add notes	选择选项以添加备注
+Select the plugins you want to use and press Enter to install or view details.	选择插件并按 Enter 安装或查看详情。
+Sending feedback is disabled	发送反馈已禁用
+Server: 	服务:
+Session flags	会话标志
+Session:	会话:
+Set key	设键
+Share the current Codex session logs and diagnostics with the team for troubleshooting.	与团队共享会话日志和诊断以排障。
+Share this and add some info about your problem:	分享并添加问题信息：
+Shared with me	共享给我
+Shared with me (link)	共享给我(链接)
+Shortcut Conflict	快捷键冲突
+Show or hide the composer shortcut overlay.	显示或隐藏输入框快捷键浮层。
+Sign in from another device with a one-time code	用一次性代码在其他设备登录
+Sign in with ChatGPT	ChatGPT 登录
+Sign in with ChatGPT to use Codex as part of your paid plan	使用 ChatGPT 登录以使用 Codex
+Sign in with Device Code	使用设备码登录
+Skip remaining app setup	跳过剩余应用设置
+Slowness, feature suggestion, UX feedback, or anything else.	缓慢、建议、UX 反馈或其他。
+Sort:	序
+Sort: 	排序
+Status: 	状态
+Still waiting?	等待中？
+Stop this follow-up flow for this plugin.	停止此插件的后续流程。
+Submit the current composer draft.	提交当前草稿。
+Submit with unanswered questions?	仍有未答问题，提交？
+Switch between a side conversation and its parent.	切换旁支与父对话。
+Target enclosing backticks.	包裹反引号。
+Target enclosing braces.	包裹花括号。
+Target enclosing brackets.	包裹方括号。
+Target enclosing double quotes.	包裹双引号。
+Target enclosing parentheses.	包裹圆括号。
+Target enclosing single quotes.	包裹单引号。
+Target the current WORD.	目标当前 WORD。
+Target the current word.	目标当前词。
+That key is not supported by `tui.keymap`.	`tui.keymap` 不支持该按键。
+That reset is no longer available. Refresh to see your current resets.	该重置已不可用，请刷新查看。
+The following files will be sent:	将发送以下文件：
+The plugin may not be usable until required apps are installed.	安装所需应用前插件可能不可用。
+This action is disabled by configuration.	该操作已被配置禁用。
+This app did not provide an install/manage URL.	此应用未提供安装/管理 URL。
+This app is already installed.	此应用已安装。
+This plugin did not provide an install location.	此插件未提供安装位置。
+This plugin is disabled by your workspace admin.	此插件已被工作区管理员禁用。
+This plugin is installed by your workspace admin.	此插件由工作区管理员安装。
+This plugin is not installable from this marketplace.	此插件不可从此市场安装。
+This remote plugin did not provide an uninstall identity.	此远程插件未提供卸载标识。
+This removes the configured marketplace from Codex.	将从 Codex 移除已配置市场。
+This section loaded successfully.	此部分加载成功。
+This updates when OpenAI Curated plugins finish loading.	Curated 插件加载完成时更新。
+This updates when marketplace installation completes.	市场安装完成时更新。
+This updates when marketplace removal completes.	市场移除完成时更新。
+This updates when marketplace upgrade completes.	市场升级完成时更新。
+This updates when plugin details load.	插件详情加载时更新。
+This updates when plugin installation completes.	插件安装完成时更新。
+This updates when shared plugins finish loading.	共享插件加载完成时更新。
+This updates when the marketplace list is ready.	市场列表就绪时更新。
+This updates when the plugin removal completes.	插件移除完成时更新。
+This updates when workspace plugins finish loading.	工作区插件加载完成时更新。
+Thread name	对话名
+Thread: 	对话:
+Time used: 	用时：
+Tip: Codex can only inspect keys your terminal sends.	提示：Codex 仅能检查终端发送的按键。
+Toggle raw scrollback mode.	切换原始回滚模式。
+Token budget: 	预算：
+Tokens used: 	令牌：
+Trust your confirmation and continue to the next app.	信任确认并继续下一个应用。
+Try again	重试
+Try again later.	稍后重试。
+Turn Fast mode on or off.	开关 Fast 模式。
+Turn Vim composer mode on or off.	开关 Vim 输入模式。
+Turn hooks on or off. Your changes are saved automatically.	开关钩子，更改自动保存。
+Type a goal objective and press Enter	输入目标并按 Enter
+Type to search	输入搜索
+Type to search branches	输入搜索分支
+Type to search plugins	输入搜索插件
+Type to search shortcuts	输入搜索快捷键
+Type your answer	输入答案
+Type your answer (optional)	输入答案（可选）
+Uninstall plugin	卸载插件
+Uninstalling plugin...	正在卸载插件…
+Unknown source	未知来源
+Updated:	更新:
+Upgrading marketplaces...	正在升级市场…
+Upload logs?	上传日志
+Usage included with Plus, Pro, Business, and Enterprise plans  	Plus、Pro、Business、Enterprise 含用量  
+Usage reset.	用量重置
+Usage reset. Checking your remaining resets...	用量重置。正在检查剩余…
+Use your own OpenAI API key for usage-based billing  	使用自己的 API 密钥按用量计费  
+User config	用户配
+Using a reset...	使用重置…
+View account usage or redeem an earned reset.	查看用量或兑换重置。
+View recent account token usage.	查看近期令牌用量。
+Vim normal	Vim 普通
+Vim normal-mode and operator shortcuts.	Vim 普通与操作符快捷。
+Vim operator	Vim 操作
+Vim text object	Vim 文本
+Visit 	访问
+Waiting for a keypress...	等待按键…
+Warm, collaborative, and helpful.	温暖、协作且有帮助。
+When Codex runs with full access, it can edit any file on your computer and run commands with network, without your approval.	完全访问时 Codex 无需审批即可编辑任意文件并联网运行命令。
+When a new session starts	新会话开始时
+When a subagent is created	创建子智能体时
+When permission is requested	请求权限时
+When the user submits a prompt	用户提交提示时
+Workspace link	工作区链
+Would you like to grant these permissions?	是否授予这些权限？
+Would you like to make the following edits?	是否进行以下修改？
+Would you like to run the following command?	是否运行以下命令？
+Yank the entire line.	复制整行。
+Yes, and allow these permissions for this session	是，本会话允许这些权限
+Yes, and allow this host for this conversation	是，本次对话允许该主机
+Yes, and allow this host in the future	是，以后允许该主机
+Yes, and don't ask again for these files	是，这些文件不再询问
+Yes, and don't ask again for this command in this session	是，本会话此命令不再询问
+Yes, grant for this turn with strict auto review	是，本回合授予并严格审查
+Yes, grant these permissions for this session	是，本会话授予这些权限
+Yes, grant these permissions for this turn	是，本回合授予这些权限
+Yes, just this once	是，仅此一次
+Yes, provide the requested info	是，提供请求信息
+You can now continue managing plugins from /plugins.	您现在可从 /plugins 继续管理插件。
+You did not grant additional permissions	您未授予额外权限
+You don't have any usage limit resets available.	您没有任何可用用量重置。
+You granted additional permissions	您已授予额外权限
+You granted additional permissions for this session	已为本会话授予额外权限
+You granted additional permissions with strict auto review	已授予额外权限并严格审查
+Your usage does not need a reset right now.	当前用量无需重置。
+[ ! ] Action Required	[ ! ] 需要操作
+[ . ] Action Required	[ . ] 需要操作
+absolute path	绝对路径
+bad result	不佳
+clear search	清除搜索
+comfortable view	舒适视图
+configuration error	配置错误
+ctrl + p / ctrl + n change field	ctrl + p / ctrl + n 切换字段
+ctrl + p / ctrl + n change question	ctrl + p / ctrl + n 切换问题
+debug inspect keypress key terminal detected actions	调试检查按键终端检测操作
+dense view	紧凑
+don't ask again	不再询问
+enter to submit	enter 提交
+enter to submit all	enter 全部提交
+enter to submit answer	enter 提交答案
+esc close	esc 关
+focus sort/filter	聚焦筛选
+good result	良好
+in an existing issue.	在现有 issue 中
+left/right	左/右
+limited by budget	受预算限制
+missing metadata	缺少元数据
+no branch	无分支
+no cwd	无
+no matches	无匹配
+not a directory	不是目录
+or connect an API key for usage-based billing	或连接 API 密钥按用量计费
+override.	覆盖。
+owner/repo, git URL, or local marketplace path	owner/repo、Git URL 或本地市场路径
+plugin details are unavailable	插件详情不可用
+privacy policy	隐私政策
+raw output	原始
+read config	读配置
+remote session	远程会话
+remote thread	远程对话
+replace all	全替换
+safety check	安全检查
+start new	新建
+tab or esc to clear notes	tab 或 esc 清除备注
+tab to add notes	tab 添加备注
+terms of service	服务条款
+thread id	对话 ID
+to cancel	取消
+to confirm	确认
+to go back	返回
+to insert or 	插入或 
+to open thread	打开对话
+to review hooks; 	审查钩子；
+to toggle; 	切换；
+to trust all; 	全部信任
+to trust; 	信任；
+to view hooks; 	查看钩子；
+usage limited	用量受限
+valid timestamp	有效时间戳
+very old	很久

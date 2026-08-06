@@ -121,6 +121,28 @@ my @pairs = (
     ['Git branch', 'Git 分支'],
 );
 
+# Load additional translations from translations.tsv next to this script.
+# Format: one pair per line, English source<TAB>Chinese translation.
+# Lines starting with '#' are comments.  Keeping the mapping in a separate
+# data file makes it easy to add new translations without editing the script,
+# for example after an official Codex update introduces new UI strings.
+my $script_dir = $0;
+$script_dir =~ s{/[^/]+$}{};
+$script_dir = '.' if $script_dir eq $0 || $script_dir eq '';
+my $tsv_path = "$script_dir/translations.tsv";
+if (open my $tsv_fh, '<:encoding(UTF-8)', $tsv_path) {
+    while (my $line = <$tsv_fh>) {
+        chomp $line;
+        next if $line =~ /^\s*#/;
+        next if $line !~ /\t/;
+        my ($src, $dst) = split /\t/, $line, 2;
+        push @pairs, [$src, $dst];
+    }
+    close $tsv_fh;
+} elsif (-e $tsv_path) {
+    die "cannot read $tsv_path: $!\n";
+}
+
 open my $in, '<:raw', $target or die "cannot read $target: $!\n";
 local $/;
 my $data = <$in>;
@@ -161,8 +183,20 @@ if (!-e $backup) {
     system('cp', '-p', $target, $backup) == 0
         or die "cannot create backup $backup: $!\n";
 }
+
+# Apply replacements from the highest offset down.  Binary string pools often
+# store adjacent string literals with no separator, and one translation can be a
+# substring of another.  If a lower-offset replacement would overlap bytes we
+# already wrote, skip it so it cannot corrupt an earlier (longer) translation.
+my $applied_until = length($data) + 1;
 for my $replacement (sort { $b->[0] <=> $a->[0] } @replacements) {
-    substr($data, $replacement->[0], $replacement->[1], $replacement->[3]);
+    my ($at, $len, $old, $replacement_data) = @$replacement;
+    if ($at + $len > $applied_until) {
+        warn "skipping overlapping replacement at offset $at (len $len)\n";
+        next;
+    }
+    substr($data, $at, $len, $replacement_data);
+    $applied_until = $at;
 }
 
 my $tmp_path = "$target_dir/.codex-zh.$$";
