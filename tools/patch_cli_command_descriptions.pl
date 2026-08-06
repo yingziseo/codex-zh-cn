@@ -103,6 +103,10 @@ my @pairs = (
     ['No actions', '无操作'],
     ['Press Enter to continue.', '按 Enter 继续。'],
 
+    # Added by Codex 0.146.1; this command is not present in the older
+    # source checkout used as the translation reference.
+    ['1.5x speed, increased usage', '加速，用量增加'],
+
     # Common static labels in the /status overlay.  Generic protocol words
     # such as "Model" and "Permissions" are intentionally not replaced.
     ['Token usage', '用量'],

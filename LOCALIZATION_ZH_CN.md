@@ -1,6 +1,6 @@
 # Codex CLI 简体中文维护指南
 
-这是本机 Codex 中文交互的长期需求文档，也是后续 AI 继续维护时必须先阅读的说明。目标是让命令菜单、状态页和常用交互弹窗尽量显示简体中文，同时保持 Codex 的命令和协议兼容。
+这是本机 Codex 中文交互的长期需求文档，也是后续 AI 继续维护时必须先阅读的说明。本次需求范围只包含 `/` 命令菜单及其说明；不要求汉化 `/status` 或其他无关交互，同时保持 Codex 的命令和协议兼容。
 
 ## 不可变规则
 
@@ -16,7 +16,8 @@
 
 - 脚本：`tools/patch_cli_command_descriptions.pl`
 - 默认目标：`/root/.codex/packages/standalone/current/bin/codex`
-- 覆盖范围：`/` 命令说明，以及能够在原字符串空间内安全替换的 `/model`、`/permissions`、`/experimental`、`/memories`、`/skills`、`/theme` 等交互文案。
+- 覆盖范围：`/` 命令列表中的所有命令名保持原文，只翻译每项右侧的功能说明；不扩展到 `/status` 或其他交互页面。
+- `/fast` 是例外：它的说明来自联网模型目录，不在客户端固定字符串中。当前通过 `/root/.codex/models_zh.json` 和 `model_catalog_json` 配置将其说明固定为“加速，用量增加”，无需编译。
 - 翻译必须短于或等于原文的 UTF-8 字节长度，脚本会自动校验并用空格填充；过长或动态生成的界面文案直接跳过，不得为此编译。
 - 命令名、模型名、路径和配置键不在翻译映射中。
 
@@ -38,17 +39,9 @@ codex --version
 
 修改磁盘上的二进制不会影响已运行的进程。应用成功后必须退出当前 Codex，再重新执行 `codex`；不需要重启服务器。
 
-## 交互界面覆盖优先级
+## `/` 菜单验证范围
 
-继续维护时按以下顺序检查：
-
-1. `/` 菜单和 `/status` 状态页；
-2. `/model` 模型与推理强度选择；
-3. `/permissions` 权限和审批选择；
-4. `/experimental`、`/memories`、`/skills`、`/theme` 等设置弹窗；
-5. `/statusline`、`/title`、`/pets`、`/goal`、`/mcp`、`/plugins`、`/hooks`。
-
-只有在二进制中存在完整、稳定且不影响机器值的静态英文字符串时才替换。动态内容、模型名称、路径、ID 和需要改变程序逻辑的文字保持原文。
+继续维护时只检查斜杠菜单本身：输入 `/` 后逐页查看所有命令说明。命令名称、模型名称、路径、ID 和需要改变程序逻辑的文字保持原文。只有稳定的说明文案才翻译；动态说明（例如 `/fast`）使用本地模型目录覆盖，不编译客户端。
 
 ## 官方版本更新
 
@@ -58,6 +51,15 @@ codex --version
 2. 运行脚本的 `--dry-run`；
 3. 若有新文案，补充脚本映射并再次 dry-run；
 4. 应用补丁、运行 `codex --version`，退出并重新启动 Codex。
+
+若官方更新了模型目录，先保存新目录，再重新生成本地中文副本并保留同一个配置键：
+
+```bash
+jq '{models: [.models[] | .service_tiers |= map(if .id=="priority" then .description="加速，用量增加" else . end)]}' \\
+  /root/.codex/models_cache.json > /root/.codex/models_zh.json
+```
+
+`model_catalog_json` 会固定当前目录快照；这样 `/fast` 不会被联网英文说明覆盖，但新增模型或 tier 需要按上面的命令手动同步。
 
 不运行 `cargo build`、`cargo test`、Rust 编译或任何会在本机产生高 CPU/高内存负载的完整构建。只有用户明确改变要求时，才讨论云端构建；默认维护路径是本地二进制静态替换。
 
@@ -85,6 +87,6 @@ codex --version
 
 ## 给后续 AI 的固定提示
 
-> 请先阅读 `LOCALIZATION_ZH_CN.md` 和 `AGENTS.md`。保留所有斜杠命令名称、配置键、模型名、路径和 API 标识符英文；只翻译用户可见说明和交互界面。优先使用无需编译的固定字符串补丁，能替换就做，必须重新编译的部分跳过。修改前 dry-run，修改后验证版本并提示退出、重新启动 Codex；始终保留官方原版回退入口。不要提交完整 Codex 源码或重量级汉化包。
+> 请先阅读 `LOCALIZATION_ZH_CN.md` 和 `AGENTS.md`。只处理 `/` 命令菜单及每项功能说明；保留斜杠命令名称、配置键、模型名、路径和 API 标识符英文，不处理 `/status` 或其他交互。优先使用无需编译的固定字符串补丁；动态的 `/fast` 说明通过 `model_catalog_json` 指向本地中文模型目录。修改前 dry-run，修改后验证版本并提示退出、重新启动 Codex；始终保留官方原版回退入口。不要提交完整 Codex 源码或重量级汉化包。
 
 本地源码目录 `/root/codex-zh` 仅作为术语和历史参考，不是发布内容。轻量维护仓库为：<https://github.com/yingziseo/codex-zh-cn>。
