@@ -102,6 +102,19 @@ my @pairs = (
     ['Custom .tmTheme files can be added', '可添加自定义 .tmTheme 文件'],
     ['No actions', '无操作'],
     ['Press Enter to continue.', '按 Enter 继续。'],
+
+    # Common static labels in the /status overlay.  Generic protocol words
+    # such as "Model" and "Permissions" are intentionally not replaced.
+    ['Token usage', '用量'],
+    ['Context window', '上下文'],
+    ['Raw output', '原始'],
+    ['Workspace headline', '工作区标题'],
+    ['Usage limit', '用量'],
+    ['Codex version', 'Codex 版本'],
+    ['Total input tokens', '输入令牌总数'],
+    ['Total output tokens', '输出令牌总数'],
+    ['Thread ID', '对话 ID'],
+    ['Git branch', 'Git 分支'],
 );
 
 open my $in, '<:raw', $target or die "cannot read $target: $!\n";
