@@ -1,0 +1,42 @@
+name: Build Chinese Codex CLI
+
+on:
+  push:
+    branches: [main, zh-cn]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-linux:
+    name: Build Linux x86_64 binary
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Install system dependencies
+        run: sudo apt-get update && sudo apt-get install -y libdbus-1-dev pkg-config
+
+      - name: Install Rust 1.95.0
+        uses: dtolnay/rust-toolchain@1.95.0
+
+      - name: Restore Cargo cache
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: codex-rs
+
+      - name: Build the Chinese CLI
+        working-directory: codex-rs
+        run: cargo build --release --bin codex
+
+      - name: Upload Linux binary
+        uses: actions/upload-artifact@v4
+        with:
+          name: codex-zh-cn-linux-x86_64
+          path: codex-rs/target/release/codex
+          if-no-files-found: error
+          retention-days: 30
